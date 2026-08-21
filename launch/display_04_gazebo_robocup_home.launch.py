@@ -7,9 +7,9 @@ from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
  
 def generate_launch_description():
-    pkg_share = get_package_share_directory('basic_diff_drive_chassis_gazebo')
+    pkg_share = get_package_share_directory('pkg03_gazebo_20260814')
  
-    model_path = os.path.join(pkg_share, 'urdf', '04_00_main_robot_gazebo.urdf.xacro')
+    model_path = os.path.join(pkg_share, 'urdf', 'model.xacro')
     world_path = os.path.join(pkg_share, 'worlds', 'robocup_home.world')
  
     robot_description_content = ParameterValue(
