@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<robot name="base_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
+<robot name="base_gazebo_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
 
   <xacro:property name="PI" value="3.1415926"/>
 
