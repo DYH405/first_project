@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/robot/ros2_ws/install/wpr_simulation2/include/**",
+        "/home/robot/ros2_ws/src/install/wpr_simulation2/include/**",
+        "/home/robot/microros_agent_ws/install/micro_ros_agent/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}

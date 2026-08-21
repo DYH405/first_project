@@ -1,0 +1,38 @@
+[0.010s] Invoking command in '/home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/ros2_ws/install/pkg01_backup_20260808_py:/home/robot/ros2_ws/src/install/pkg01_backup_20260808_py:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814 -- -j4 -l4
+[0.042s] Invoked command in '/home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/ros2_ws/install/pkg01_backup_20260808_py:/home/robot/ros2_ws/src/install/pkg01_backup_20260808_py:/opt/ros/humble /usr/bin/cmake --build /home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814 -- -j4 -l4
+[0.046s] Invoking command in '/home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/ros2_ws/install/pkg01_backup_20260808_py:/home/robot/ros2_ws/src/install/pkg01_backup_20260808_py:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814
+[0.049s] -- Install configuration: ""
+[0.049s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf
+[0.049s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/main_robot.urdf.xacro
+[0.049s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts
+[0.049s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/base.urdf.xacro
+[0.049s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/sensors
+[0.050s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/sensors/camera.urdf.xacro
+[0.050s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/sensors/imu.urdf.xacro
+[0.050s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/sensors/lidar.urdf.xacro
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/plugins.urdf.xacro
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/caster.urdf.xacro
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/wheel.urdf.xacro
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/urdf/parts/sensors.urdf.xacro
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/launch
+[0.051s] -- Installing: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/launch/gazebo_test.launch.py
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/rviz
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/rviz/rviz.rviz
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/worlds
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/worlds/robocup_home.world
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/ament_index/resource_index/package_run_dependencies/pkg03_gazebo_20260814
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/ament_index/resource_index/parent_prefix_path/pkg03_gazebo_20260814
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/environment/ament_prefix_path.sh
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/environment/ament_prefix_path.dsv
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/environment/path.sh
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/environment/path.dsv
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/local_setup.bash
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/local_setup.sh
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/local_setup.zsh
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/local_setup.dsv
+[0.051s] -- Installing: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/package.dsv
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/ament_index/resource_index/packages/pkg03_gazebo_20260814
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/cmake/pkg03_gazebo_20260814Config.cmake
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/cmake/pkg03_gazebo_20260814Config-version.cmake
+[0.051s] -- Up-to-date: /home/robot/ros2_ws/src/pkg03_gazebo_20260814/install/pkg03_gazebo_20260814/share/pkg03_gazebo_20260814/package.xml
+[0.053s] Invoked command in '/home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/ros2_ws/install/pkg01_backup_20260808_py:/home/robot/ros2_ws/src/install/pkg01_backup_20260808_py:/opt/ros/humble /usr/bin/cmake --install /home/robot/ros2_ws/src/pkg03_gazebo_20260814/build/pkg03_gazebo_20260814

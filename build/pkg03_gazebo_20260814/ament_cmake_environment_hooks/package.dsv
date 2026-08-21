@@ -1,0 +1,4 @@
+source;share/pkg03_gazebo_20260814/local_setup.bash
+source;share/pkg03_gazebo_20260814/local_setup.dsv
+source;share/pkg03_gazebo_20260814/local_setup.sh
+source;share/pkg03_gazebo_20260814/local_setup.zsh
