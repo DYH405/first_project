@@ -43,11 +43,10 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/pkg03_gazebo_20260814" TYPE DIRECTORY FILES
-    "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/urdf"
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/pkg03_gazebo_20260814/" TYPE DIRECTORY FILES
     "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/launch"
-    "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/rviz"
     "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/worlds"
+    "/home/robot/ros2_ws/src/pkg03_gazebo_20260814/urdf"
     )
 endif()
 

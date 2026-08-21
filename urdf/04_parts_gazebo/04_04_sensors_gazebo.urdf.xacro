@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="sensors_gazebo_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find basic_diff_drive_chassis_gazebo)/urdf/04_parts_gazebo/sensors/04_04_01_lidar_gazebo.urdf.xacro"/>
+  <xacro:include filename="$(find basic_diff_drive_chassis_gazebo)/urdf/04_parts_gazebo/sensors/04_04_02_imu_gazebo.urdf.xacro"/>
+  <xacro:include filename="$(find basic_diff_drive_chassis_gazebo)/urdf/04_parts_gazebo/sensors/04_04_03_camera_gazebo.urdf.xacro"/>
+</robot>

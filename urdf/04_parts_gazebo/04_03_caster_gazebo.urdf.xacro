@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
-<robot name="caster_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
+<robot name="caster_gazebo_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
  
   <xacro:property name="caster_radius" value="0.025"/>
   <xacro:property name="caster_mass" value="0.05"/>
  
-  <xacro:macro name="caster_wheel" params="x y z">
+  <xacro:macro name="caster_wheel_gazebo" params="x y z">
  
     <link name="caster_link">
       <visual>

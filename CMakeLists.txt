@@ -7,17 +7,15 @@ endif()
 
 # find dependencies
 find_package(ament_cmake REQUIRED)
-find_package(rclcpp REQUIRED)
-#翻译：Xacro节点-ROS2自带功能包
+find_package(urdf REQUIRED)
 find_package(xacro REQUIRED)
 
-
-install(DIRECTORY 
-  urdf
+install(
+  DIRECTORY 
   launch
-  rviz
   worlds
-  DESTINATION share/${PROJECT_NAME}
+  urdf
+  DESTINATION share/${PROJECT_NAME}/
 )
 
 if(BUILD_TESTING)

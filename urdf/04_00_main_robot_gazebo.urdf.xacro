@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="basic_diff_drive_robot_gazebo" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="04_parts_gazebo/04_01_base_gazebo.urdf.xacro"/>
+  <xacro:include filename="04_parts_gazebo/04_02_wheel_gazebo.urdf.xacro"/>
+  <xacro:include filename="04_parts_gazebo/04_03_caster_gazebo.urdf.xacro"/>
+  <xacro:include filename="04_parts_gazebo/04_04_sensors_gazebo.urdf.xacro"/>
+  <xacro:include filename="04_parts_gazebo/04_05_plugins_gazebo.urdf.xacro"/>
+
+  <xacro:drive_wheel_module_gazebo prefix="left" x="-0.06" y="0.12" side="1"/>
+  <xacro:drive_wheel_module_gazebo prefix="right" x="-0.06" y="-0.12" side="-1"/>
+
+  <xacro:caster_wheel_gazebo x="0.12" y="0" z="-0.025"/>
+
+  <xacro:diff_drive_plugin/>
+
+</robot>

@@ -1,6 +1,0 @@
-<?xml version="1.0"?>
-<robot name="sensors_module" xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <xacro:include filename="$(find pkg03_gazebo_20260814)/urdf/parts/sensors/lidar.urdf.xacro"/>
-  <xacro:include filename="$(find pkg03_gazebo_20260814)/urdf/parts/sensors/imu.urdf.xacro"/>
-  <xacro:include filename="$(find pkg03_gazebo_20260814)/urdf/parts/sensors/camera.urdf.xacro"/>
-</robot>
